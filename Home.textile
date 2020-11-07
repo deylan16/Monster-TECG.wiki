@@ -7,7 +7,7 @@ Breve descripcion del problema:
  
 Diagrama de clases del proyecto.
 
-!https://ibb.co/DGqmfK5!
+!https://drive.google.com/file/d/1y78OQb_oDtZAOKQ0bq0DWNnHanj74rhp/view?usp=sharing!
 
 Diagrama de arquitectura.
 
