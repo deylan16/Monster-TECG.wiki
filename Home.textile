@@ -7,7 +7,7 @@ Breve descripcion del problema:
  
 Diagrama de clases del proyecto.
 
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/c3133c0b-e354-463d-ad91-2e663fd8cd0b" id="rdULgJhK25CJ"></iframe></div>
+!https://ibb.co/DGqmfK5!
 
 Diagrama de arquitectura.
 
