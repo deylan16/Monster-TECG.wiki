@@ -7,7 +7,8 @@ Breve descripcion del problema:
  
 Diagrama de clases del proyecto.
 
-!https://drive.google.com/file/d/1y78OQb_oDtZAOKQ0bq0DWNnHanj74rhp/view?usp=sharing!
+!https://lucid.app/publicSegments/view/2988dd7c-8b59-408b-977b-3ae67cee077f/image.png!
 
 Diagrama de arquitectura.
 
+!https://lucid.app/publicSegments/view/5919b901-55cc-4e05-9351-ed679f9837d7/image.png!
